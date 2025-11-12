@@ -1,4 +1,4 @@
 FROM python:3.8-slim
-RUN pip install prometheus_client
-COPY app.py /app.py
-CMD ["python", "/app.py"]
+RUN pip install flask
+COPY custom_exporter.py /custom_exporter.py
+CMD ["python", "/custom_exporter.py"]
